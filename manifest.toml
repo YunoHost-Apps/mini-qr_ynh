@@ -7,7 +7,7 @@ name = "Mini-qr"
 description.en = "Create & scan cute qr codes easily"
 description.fr = "Créez et scannez facilement de jolis codes QR"
 
-version = "0.34.0~ynh1"
+version = "0.35.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -47,8 +47,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/lyqht/mini-qr/archive/refs/tags/v0.34.0.tar.gz"
-    sha256 = "dfe0451c16e28a92fc11ec2ca2f086a3ed40a19cc79c12ac44da1804077d6bc0"
+    url = "https://github.com/lyqht/mini-qr/archive/refs/tags/v0.35.0.tar.gz"
+    sha256 = "7e66dd00181081df955fecc3567a424f278ade598b29a586865c35f7f00187cf"
 
     autoupdate.strategy = "latest_github_tag"
 
